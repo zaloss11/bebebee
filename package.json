@@ -1,0 +1,13 @@
+{
+  "name": "rpg-chess",
+  "version": "1.0.0",
+  "description": "RPG Chess - Chess with RPG mechanics",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "cd backend && node server.js",
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "setup": "npm run install:all && npm run build:frontend"
+  }
+}
